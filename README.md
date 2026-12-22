@@ -47,4 +47,5 @@ python sav_tri_rus.pyw
 Стек технологий
 
 • Микроконтроллер и периферия: STM32F411 (ARM Cortex-M4), DDS AD9854, UART, SPI / параллельный интерфейс шины данных, аппаратные таймеры и прерывания.
-• Языки и инструменты: C / C++ (STM32CubeIDE, CubeMX), Python 3 (Tkinter, PySerial, PyInstaller).
+• Языки и инструменты: C / C++ (STM32CubeIDE, CubeMX), Python 3 (Tkinter, PySerial, PyInstaller).![Uploading hmi_panel_demo.png.png…]()
+
