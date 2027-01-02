@@ -362,6 +362,14 @@ def disconnect_serial():
         winsound.Beep(600, 50)
 
 
+def close_window():
+    """Крестик делает то же, что кнопка ВЫХОД: СБРОС на плату, порт закрыт. Потом закрывается окно."""
+    try:
+        disconnect_serial()
+    finally:
+        root.destroy()
+
+
 def frequency_error(mode_char, f1, bw, pll):
     """AD9854 не может выдать частоту выше половины своего такта (опора × PLL)."""
     limit = REF_CLK_MHZ * pll / 2
@@ -1231,6 +1239,7 @@ def build_entire_ui():
 # 11. АВТОМАТИЧЕСКИЙ СИНХРОННЫЙ СТАРТ СИСТЕМЫ ПРИБОРА
 # ==============================================================================
 build_entire_ui()
+root.protocol("WM_DELETE_WINDOW", close_window)
 threading.Thread(target=read_console, daemon=True).start()
 process_rx()
 root.mainloop()
