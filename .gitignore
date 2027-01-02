@@ -1,0 +1,12 @@
+# STM32CubeIDE
+Debug/
+Release/
+.settings/
+*.launch
+# PyInstaller
+build/
+dist/
+*.spec
+# Python
+__pycache__/
+*.py[cod]
